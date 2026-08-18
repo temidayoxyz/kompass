@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1D2A44"/>
+  <path d="M0 630 L0 470 Q300 400 600 460 T1200 430 L1200 630 Z" fill="#131C30"/>
+  <path d="M60 520 L240 250 L420 520 Z" fill="#D98E32" opacity="0.9"/>
+  <text x="490" y="280" font-family="Georgia, serif" font-size="140" fill="#F5F0E6">Kompass</text>
+  <text x="492" y="345" font-family="Georgia, serif" font-size="42" font-style="italic" fill="#EDB870">the journey is the destination's best friend</text>
+  <text x="492" y="430" font-family="Arial, sans-serif" font-size="25" fill="#EDB870" letter-spacing="6">SLOW RAIL JOURNEYS · COPENHAGEN · EUROPE</text>
+  <text x="492" y="500" font-family="Arial, sans-serif" font-size="21" fill="#EAE2D2">Sleeper trains, small stations, and the places in between</text>
+  <circle cx="240" cy="420" r="90" fill="none" stroke="#F5F0E6" stroke-width="3" opacity="0.5"/>
+  <path d="M240 345 L242 405 L300 435" stroke="#D98E32" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.9"/>
+</svg>

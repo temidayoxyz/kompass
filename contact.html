@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Kompass Slow Travel</title>
+  <meta name="description" content="Start a slow journey with Kompass — tell us what the trip is for, and we'll design a rail route around it." />
+  <meta property="og:title" content="Contact — Kompass Slow Travel" />
+  <meta property="og:image" content="/kompass/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/kompass/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="contact"></header>
+
+  <main>
+    <section class="page-hero page-hero-contact">
+      <p class="kicker">Contact</p>
+      <h1>Tell us about<br /><em>the trip you're imagining.</em></h1>
+      <p class="lede">A birthday, a blank week, a question you need to answer. Describe it however you like — we'll write back with a route and a map you'll want to frame.</p>
+    </section>
+
+    <section class="contact-grid section">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="topic">What's the trip for?</label>
+          <select id="topic" name="topic">
+            <option>A birthday or anniversary</option>
+            <option>A blank week</option>
+            <option>A question I need to answer</option>
+            <option>Just because</option>
+            <option>Something else entirely</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Tell us about it</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-amber" type="submit">Send the letter</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-side">
+        <div class="side-card">
+          <p class="kicker">The office</p>
+          <p><strong>Kompass rejser</strong><br />Lille Kongensgade 14<br />1074 København K, Denmark</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Hours</p>
+          <p><strong>Mon–Fri</strong> 09:00 – 17:00<br /><strong>Sat</strong> 10:00 – 14:00, near the station<br /><strong>Sun</strong> on a train, somewhere</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Write</p>
+          <p><a href="mailto:hej@kompassrejser.dk">hej@kompassrejser.dk</a><br /><a href="tel:+4533120980">+45 33 12 09 80</a></p>
+        </div>
+        <div class="side-card side-card-img">
+          <img src="/kompass/img/cabin-interior.jpg" alt="A vintage train cabin interior in Istanbul" />
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
