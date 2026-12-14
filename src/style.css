@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════════════
    KOMPASS — Slow Travel, Copenhagen
    The journey is the destination · night blue, ticket cream
-   Instrument Serif (display) + Plus Jakarta Sans (body)
+   Spectral (display) + Public Sans (body)
    ═══════════════════════════════════════════════════════════ */
 
 :root {
@@ -16,8 +16,8 @@
   --ink-soft: #5A6068;
   --line: rgba(35, 39, 46, 0.14);
   --line-light: rgba(245, 240, 230, 0.18);
-  --font-display: 'Instrument Serif', Georgia, serif;
-  --font-body: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --font-display: 'Spectral', Georgia, serif;
+  --font-body: 'Public Sans', 'Segoe UI', sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -39,7 +39,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.12; }
 
-h1 em, h2 em { font-style: italic; color: var(--amber); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--amber); color: var(--cream); }
 
@@ -116,11 +116,10 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--amber);
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -137,7 +136,6 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-soft);
   padding: 0.3rem 0;
   position: relative;
@@ -219,7 +217,6 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.95rem 2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -269,7 +266,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(19, 28, 48, 0.93) 0%, rgba(19, 28, 48, 0.38) 55%, rgba(19, 28, 48, 0.5) 100%);
+  background: rgba(19,28,48,0.78);
 }
 
 .hero-content {
@@ -281,9 +278,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 1.1rem;
   font-weight: 700;
@@ -315,7 +311,6 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
   padding: 1.4rem 1.7rem;
   display: grid;
   gap: 0.2rem;
-  border-left: 8px solid var(--amber);
   transform: rotate(1deg);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
   min-width: 220px;
@@ -334,10 +329,9 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .ticket-note {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--amber);
 }
 
@@ -397,7 +391,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .route-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
 
-.route-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s; }
+.route-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 300ms; }
 
 .route-card:hover .route-img img { transform: scale(1.05); }
 
@@ -423,9 +417,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .route-meta {
   display: block;
   margin: 0 1.6rem;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--amber);
   font-weight: 700;
 }
@@ -516,10 +509,9 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .j-entry:hover { transform: translateY(-4px); border-color: rgba(217, 142, 50, 0.5); }
 
 .j-date {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--amber);
 }
 
@@ -553,8 +545,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--cream-dim), var(--cream));
+  background: var(--cream-dim);
 }
 
 .page-hero h1 {
@@ -564,8 +555,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .page-hero .lede { color: var(--ink-soft); max-width: 52ch; }
 
-.page-hero-journal { background: linear-gradient(180deg, #E6DCC8, var(--cream)); }
-.page-hero-contact { background: linear-gradient(180deg, #DCE2DC, var(--cream)); }
+.page-hero-journal { background: rgba(230,220,200,0.78); }
+.page-hero-contact { background: rgba(220,226,220,0.78); }
 
 /* ── Route list (routes page) ── */
 
@@ -583,16 +574,15 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .rrow-img { overflow: hidden; }
 
-.rrow-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 0.7s; }
+.rrow-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 300ms; }
 
 .rrow:hover .rrow-img img { transform: scale(1.04); }
 
 .rrow-tag {
   display: inline-block;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--cream);
   background: var(--night);
   padding: 0.35rem 0.8rem;
@@ -605,10 +595,9 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .rrow-meta {
   display: block;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 1.4rem;
 }
@@ -645,10 +634,9 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .jpost-date {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--amber);
 }
 
@@ -677,9 +665,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--amber);
   font-weight: 700;
 }
@@ -699,7 +686,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--amber);
 }
 
@@ -732,8 +719,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible { opacity: 1; transform: none; }
@@ -768,9 +755,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .footer-cols { display: flex; gap: 4rem; flex-wrap: wrap; }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 1rem;
   font-weight: 700;
