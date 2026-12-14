@@ -793,3 +793,119 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   .hero-media img { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* ── Homepage timetable hero (homepage only) ── */
+
+body.page-home .hero--timetable {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  grid-template-areas: "content board" "media media";
+  grid-template-rows: auto clamp(230px, 32vh, 320px);
+  min-height: 0;
+  align-items: stretch;
+  background: var(--cream);
+  overflow: visible;
+}
+
+body.page-home .hero--timetable .hero-content {
+  grid-area: content;
+  align-self: start;
+  max-width: none;
+  margin: 0;
+  padding: 8.5rem 2rem 3.2rem max(2rem, calc((100vw - 1240px) / 2 + 2rem));
+}
+
+body.page-home .hero--timetable h1 {
+  color: var(--night);
+  font-size: clamp(2.7rem, 5.6vw, 4.9rem);
+  text-wrap: balance;
+}
+
+body.page-home .hero--timetable h1 em { color: var(--amber-deep); }
+body.page-home .hero--timetable .lede { color: var(--ink-soft); font-size: 1.08rem; }
+
+body.page-home .hero--timetable .hero-ticket {
+  grid-area: board;
+  position: relative;
+  top: auto;
+  right: auto;
+  align-self: start;
+  justify-self: stretch;
+  min-width: 0;
+  margin: 7.2rem max(2rem, calc((100vw - 1240px) / 2 + 2rem)) 0 0;
+  background: var(--night);
+  color: var(--cream);
+  transform: none;
+  box-shadow: none;
+  padding: 1.8rem 2rem 1.2rem;
+}
+
+body.page-home .hero--timetable .ticket-route {
+  color: var(--cream);
+  font-size: 1.65rem;
+}
+
+body.page-home .hero--timetable .ticket-line {
+  display: block;
+  border-top: 1px dashed var(--line-light);
+  color: var(--cream-dim);
+  font-variant-numeric: tabular-nums;
+  margin-top: 0.5rem;
+  padding-top: 0.6rem;
+}
+
+body.page-home .hero--timetable .ticket-note { color: #EDB870; display: block; margin-top: 0.35rem; }
+
+body.page-home .hero--timetable .departure-rows {
+  list-style: none;
+  margin-top: 1rem;
+  border-top: 1px solid var(--line-light);
+}
+
+body.page-home .hero--timetable .departure-rows li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.62rem 0;
+  border-bottom: 1px solid var(--line-light);
+  font-size: 0.92rem;
+}
+
+body.page-home .hero--timetable .dep-route { font-weight: 600; color: var(--cream); }
+body.page-home .hero--timetable .dep-meta {
+  color: var(--cream-dim);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+body.page-home .hero--timetable .hero-media {
+  grid-area: media;
+  position: relative;
+  inset: auto;
+  z-index: 0;
+}
+
+body.page-home .hero--timetable .hero-media img {
+  filter: none;
+  object-position: center 42%;
+}
+
+body.page-home .hero--timetable .hero-media::after { display: none; }
+
+@media (max-width: 820px) {
+  body.page-home .hero--timetable {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "content" "board" "media";
+    grid-template-rows: auto auto 215px;
+  }
+  body.page-home .hero--timetable .hero-content { padding: 6.8rem 1.25rem 2rem; }
+  body.page-home .hero--timetable h1 { font-size: clamp(2.4rem, 10.5vw, 3.1rem); }
+  body.page-home .hero--timetable .hero-ticket {
+    margin: 0 1.25rem 2rem;
+  }
+  body.page-home .hero--timetable .departure-rows li { gap: 0.6rem; }
+  body.page-home .hero--timetable .dep-meta { white-space: normal; text-align: right; }
+}
+
+body.page-home #site-header .nav-list a.btn-amber { color: var(--night); }
